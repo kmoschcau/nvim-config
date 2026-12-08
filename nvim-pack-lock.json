@@ -50,7 +50,7 @@
       "src": "https://github.com/gregorias/coop.nvim"
     },
     "csvview.nvim": {
-      "rev": "8248a6021b781fc9c98ed26cbca9996449d07fef",
+      "rev": "41b68cfa41ba587cce9dba48c047f4ca0befa02d",
       "src": "https://github.com/hat0uma/csvview.nvim"
     },
     "dial.nvim": {
@@ -62,7 +62,7 @@
       "src": "https://github.com/rafamadriz/friendly-snippets"
     },
     "gitsigns.nvim": {
-      "rev": "3a807e2df9b8cf65997d49d41842d6229b484eed",
+      "rev": "43522561d6c6db677c3fc45c875c9680247eee61",
       "src": "https://github.com/lewis6991/gitsigns.nvim"
     },
     "grug-far.nvim": {
@@ -90,7 +90,7 @@
       "src": "https://github.com/Bilal2453/luvit-meta"
     },
     "markdown-table-mode.nvim": {
-      "rev": "0b768b58ec45afb7cb091175e837b7f5461663af",
+      "rev": "c49e9ec7e55f4fb53668b1be197a5042c16030b4",
       "src": "https://github.com/Kicamon/markdown-table-mode.nvim"
     },
     "mason.nvim": {
@@ -106,7 +106,7 @@
       "src": "https://github.com/AckslD/muren.nvim"
     },
     "neoconf.nvim": {
-      "rev": "83566f074ffd741720c7853939f69dc37bf65a84",
+      "rev": "1d1d6ae44a4961b487d29f43aa25a4e28083cd02",
       "src": "https://github.com/folke/neoconf.nvim"
     },
     "nvim-autopairs": {
