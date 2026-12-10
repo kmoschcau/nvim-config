@@ -39,6 +39,7 @@ words:
   - defaulttable
   - denols
   - diffopt
+  - difftool
   - emsg
   - exitcode
   - expandtab
