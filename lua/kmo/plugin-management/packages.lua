@@ -239,8 +239,6 @@ vim.pack.add {
 
   { src = gh "tpope/vim-fugitive" },
 
-  { src = gh "tpope/vim-unimpaired" },
-
   { src = gh "Wansmer/treesj" },
 
   { src = gh "windwp/nvim-autopairs" },

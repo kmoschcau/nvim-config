@@ -60,14 +60,6 @@ vim.keymap.set("n", "<C-x>", function()
   map.manipulate("decrement", "normal")
 end, { desc = "Dial: decrement" })
 
-vim.keymap.set("n", "g<C-a>", function()
-  map.manipulate("increment", "gnormal")
-end, { desc = "Dial: Start a new dial additive increment, use with ." })
-
-vim.keymap.set("n", "g<C-x>", function()
-  map.manipulate("decrement", "gnormal")
-end, { desc = "Dial: Start a new dial additive decrement, use with ." })
-
 vim.keymap.set("x", "<C-a>", function()
   map.manipulate("increment", "visual")
 end, { desc = "Dial: increment" })

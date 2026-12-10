@@ -48,7 +48,7 @@ local config = {
       silent = true,
     })
 
-    vim.keymap.set("n", "]C", function()
+    vim.keymap.set("n", "]<C-c>", function()
       vim.schedule(function()
         gs.nav_hunk("next", { target = "staged" })
       end)
@@ -78,7 +78,7 @@ local config = {
       silent = true,
     })
 
-    vim.keymap.set("n", "[C", function()
+    vim.keymap.set("n", "[<C-c>", function()
       vim.schedule(function()
         gs.nav_hunk("prev", { target = "staged" })
       end)
