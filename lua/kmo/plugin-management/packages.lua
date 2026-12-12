@@ -154,8 +154,6 @@ vim.pack.add {
 
   { src = gh "jmbuhr/otter.nvim" },
 
-  { src = gh "Kicamon/markdown-table-mode.nvim" },
-
   { src = gh "kosayoda/nvim-lightbulb" },
 
   { src = gh "rafamadriz/friendly-snippets" },
