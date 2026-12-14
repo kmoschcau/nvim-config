@@ -47,7 +47,6 @@ vim.lsp.enable {
   "nushell",
   "omnisharp",
   "oxlint",
-  "phpactor",
   "phpantom_lsp",
   "powershell_es",
   "prosemd_lsp",

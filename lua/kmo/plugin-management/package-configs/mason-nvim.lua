@@ -87,7 +87,6 @@ local lsp_to_mason_package = {
   marksman = "marksman",
   -- omnisharp = "omnisharp",
   oxlint = "oxlint",
-  phpactor = "phpactor",
   phpantom_lsp = "phpantom_lsp",
   powershell_es = "powershell-editor-services",
   prosemd_lsp = "prosemd-lsp",
