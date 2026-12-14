@@ -145,7 +145,6 @@ vim.pack.add {
 
   { src = gh "folke/zen-mode.nvim" },
 
-  { src = gh "gregorias/coop.nvim" },
   { src = gh "gregorias/coerce.nvim" },
 
   { src = gh "hat0uma/csvview.nvim" },
