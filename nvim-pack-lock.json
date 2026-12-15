@@ -46,7 +46,7 @@
       "src": "https://github.com/stevearc/conform.nvim"
     },
     "csvview.nvim": {
-      "rev": "41b68cfa41ba587cce9dba48c047f4ca0befa02d",
+      "rev": "f61cdcd2053f23df2620cc4f2c6b15bcd19725fa",
       "src": "https://github.com/hat0uma/csvview.nvim"
     },
     "dial.nvim": {
@@ -58,7 +58,7 @@
       "src": "https://github.com/rafamadriz/friendly-snippets"
     },
     "gitsigns.nvim": {
-      "rev": "18afa45c4ca6dc8aaf6dacaca7559fc5c290cb48",
+      "rev": "2f3c87732513b4a849e87936b9d077288167f94b",
       "src": "https://github.com/lewis6991/gitsigns.nvim"
     },
     "grug-far.nvim": {
@@ -90,7 +90,7 @@
       "src": "https://github.com/mason-org/mason.nvim"
     },
     "mini.nvim": {
-      "rev": "074335cd1d1877d67b4458c3b6a149bb606bfe75",
+      "rev": "98aa0d6f01bc3f25f6849fbfccbf5c9644803ce3",
       "src": "https://codeberg.org/nvim-mini/mini.nvim"
     },
     "muren.nvim": {
@@ -98,7 +98,7 @@
       "src": "https://github.com/AckslD/muren.nvim"
     },
     "neoconf.nvim": {
-      "rev": "8504ed7e3937aa34f28ba08a944c01e438652436",
+      "rev": "3c2934bd924a18ed57f9a056d8e9196fa0dfefa4",
       "src": "https://github.com/folke/neoconf.nvim"
     },
     "nvim-autopairs": {
@@ -154,7 +154,7 @@
       "src": "https://codeberg.org/mfussenegger/nvim-lint"
     },
     "nvim-lspconfig": {
-      "rev": "6b6f65de414c5e5962ce4f68e2a73bb4affcf334",
+      "rev": "e9e80b9682822afeadcc25d4aa44b574bddcf975",
       "src": "https://github.com/neovim/nvim-lspconfig"
     },
     "nvim-navic": {
