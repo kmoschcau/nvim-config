@@ -2001,6 +2001,7 @@ local highlights_light = {
 local highlights_dark_overrides = {
   Cursor    = { bg = palette.interact.cursor.normal },
   CurSearch = { bg = invert_l(highlights_light.CurSearch.bg, "cusp") },
+  DiffText  = { bg = modify_l(invert_l(palette.diff.text_change.light), 10) },
 }
 
 -- }}}
