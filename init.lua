@@ -221,16 +221,8 @@ end, {
 
 -- key maps {{{
 
--- formatoptions toggles
-vim.keymap.set("n", "[Fa", function()
-  vim.opt_local.formatoptions:append "a"
-end, { desc = "Formatoptions: Enable automatic paragraph formatting." })
+require "kmo.option-toggles"
 
-vim.keymap.set("n", "]Fa", function()
-  vim.opt_local.formatoptions:remove "a"
-end, { desc = "Formatoptions: Disable automatic paragraph formatting." })
-
--- highlight group inspection
 vim.keymap.set("n", "<F10>", function()
   vim.show_pos()
 end, { desc = "Syntax: Show highlight group information at cursor position." })

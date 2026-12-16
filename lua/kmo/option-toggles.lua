@@ -9,3 +9,11 @@ vim.keymap.set("n", "yod", function()
     vim.cmd.diffthis()
   end
 end, { desc = "Toggle diff mode" })
+
+vim.keymap.set("n", "[Fa", function()
+  vim.opt_local.formatoptions:append "a"
+end, { desc = "Formatoptions: Enable automatic paragraph formatting." })
+
+vim.keymap.set("n", "]Fa", function()
+  vim.opt_local.formatoptions:remove "a"
+end, { desc = "Formatoptions: Disable automatic paragraph formatting." })
