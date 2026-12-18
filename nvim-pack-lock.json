@@ -90,7 +90,7 @@
       "src": "https://github.com/mason-org/mason.nvim"
     },
     "mini.nvim": {
-      "rev": "98aa0d6f01bc3f25f6849fbfccbf5c9644803ce3",
+      "rev": "f611abdd2ce4fc5851ff971b914848c98054fe46",
       "src": "https://codeberg.org/nvim-mini/mini.nvim"
     },
     "muren.nvim": {
@@ -279,7 +279,7 @@
       "src": "https://github.com/chaoren/vim-wordmotion"
     },
     "vimtex": {
-      "rev": "fe5f36bf024b12388c70b1027a75568d3b763146",
+      "rev": "b5096134ab115db8e8b3ca7dc99c9a42ed483c61",
       "src": "https://github.com/lervag/vimtex"
     },
     "wezterm-types": {
