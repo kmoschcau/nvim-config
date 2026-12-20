@@ -34,7 +34,7 @@
       "src": "https://github.com/micangl/cmp-vimtex"
     },
     "coerce.nvim": {
-      "rev": "44ee7444fc53951a47e30f94df5bf0a326225477",
+      "rev": "efded0f571fe8720af855fb34db66fd91adb6f1c",
       "src": "https://github.com/gregorias/coerce.nvim"
     },
     "colorful-menu.nvim": {
@@ -170,7 +170,7 @@
       "src": "https://github.com/chrisgrieser/nvim-rulebook"
     },
     "nvim-treesitter": {
-      "rev": "56b638318d46d81cc71976dc88fee8ebeb4a80f0",
+      "rev": "ac130d8d0b6bbcd7e1bb77c350790739557b224b",
       "src": "https://github.com/nvim-treesitter/nvim-treesitter"
     },
     "nvim-treesitter-context": {
