@@ -1,11 +1,5 @@
 ; extends
 
-(method_invocation
-  "." @operator)
-
-(scoped_identifier
-  "." @operator)
-
 (wildcard
   "?" @punctuation.special)
 
