@@ -1832,34 +1832,6 @@ local highlights_light = {
 
   -- }}}
 
-  -- lazy.nvim | https://github.com/folke/lazy.nvim {{{
-
-  -- These are only for backward-compatibility with Lazy. Lazy sometimes uses
-  -- these directly, so there is no better way to set these.
-  Bold   = { link = "@markup.strong" },
-  Italic = { link = "@markup.italic" },
-
-  LazyCommitScope   = { fg = palette.syntax.parameter, italic = true, nocombine = true },
-  LazyCommitType    = { link = "@keyword"},
-  LazyDir           = { link = "@markup.link" },
-  LazyProgressDone  = { fg = framing.current.normal.bg, bg = framing.current.normal.bg },
-  LazyProgressTodo  = framing.neutral.c_no_fg,
-  LazyProp          = { fg = palette.syntax.property },
-  LazyReasonCmd     = { link = "@function" },
-  LazyReasonEvent   = { fg = palette.syntax["coroutine"] },
-  LazyReasonFt      = { link = "@string" },
-  LazyReasonImport  = { link = "@module" },
-  LazyReasonInit    = { link = "@attribute" },
-  LazyReasonKeys    = { link = "@operator" },
-  LazyReasonPlugin  = { link = "@keyword.import" },
-  LazyReasonRequire = { link = get_mini_icon_hl("lua", { category = "filetype" }) },
-  LazyReasonRuntime = { link = get_mini_icon_hl("vim", { category = "filetype" }) },
-  LazyReasonSource  = { link = "@character" },
-  LazyReasonStart   = { link = "@keyword.directive" },
-  LazyUrl           = { link = "@markup.link" },
-
-  -- }}}
-
   -- lualine.nvim | https://github.com/nvim-lualine/lualine.nvim {{{
 
   LualineA               = framing.current.normal,
