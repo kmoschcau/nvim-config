@@ -1,2 +1,0 @@
-; extends
-(comment) @comment.documentation
