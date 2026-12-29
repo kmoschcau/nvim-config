@@ -7,18 +7,6 @@
   "namespace" @keyword.module
   name: (identifier) @module)
 
-(type_arguments
-  [
-    "<"
-    ">"
-  ] @punctuation.special)
-
-(type_parameters
-  [
-    "<"
-    ">"
-  ] @punctuation.special)
-
 (interface_declaration
   "interface" @keyword.interface
   name: (type_identifier) @interface)

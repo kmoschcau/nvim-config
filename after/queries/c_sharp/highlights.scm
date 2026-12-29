@@ -26,18 +26,6 @@
 (namespace_declaration
   "namespace" @keyword.module)
 
-(type_parameter_list
-  [
-    "<"
-    ">"
-  ] @punctuation.special)
-
-(type_argument_list
-  [
-    "<"
-    ">"
-  ] @punctuation.special)
-
 (class_declaration
   "class" @keyword.class)
 

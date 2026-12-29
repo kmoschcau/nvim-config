@@ -1,8 +1,5 @@
 ; extends
 
-(wildcard
-  "?" @punctuation.special)
-
 (package_declaration
   "package" @keyword.module
   (scoped_identifier
@@ -15,13 +12,6 @@
 (scoped_identifier
   (scoped_identifier
     (identifier) @module))
-
-(generic_type
-  (type_arguments
-    [
-      "<"
-      ">"
-    ] @punctuation.special))
 
 (enum_declaration
   "enum" @keyword.enum
