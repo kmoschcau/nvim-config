@@ -9,12 +9,5 @@
   "const"
   left: (identifier) @constant)
 
-(method_definition
-  [
-    "get"
-    "set"
-  ] @keyword.property
-  name: (property_identifier) @property)
-
 (class_declaration
   "class" @keyword.class)

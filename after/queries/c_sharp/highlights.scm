@@ -46,9 +46,3 @@
 
 (enum_declaration
   "enum" @keyword.enum)
-
-(accessor_declaration
-  name: [
-    "get"
-    "set"
-  ] @keyword.property)
