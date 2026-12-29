@@ -3,9 +3,6 @@
 (lambda_expression
   (modifier) @keyword.coroutine)
 
-(binary_expression
-  operator: _ @operator)
-
 (extern_alias_directive
   "extern" @keyword.import
   "alias" @keyword.import
