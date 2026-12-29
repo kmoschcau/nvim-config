@@ -1,8 +1,5 @@
 ; extends
 
-(ambient_declaration
-  "global" @module)
-
 (internal_module
   "namespace" @keyword.module
   name: (identifier) @module)
