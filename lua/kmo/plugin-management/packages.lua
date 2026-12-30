@@ -158,8 +158,6 @@ vim.pack.add {
   { src = gh "rafamadriz/friendly-snippets" },
   { src = gh "L3MON4D3/LuaSnip" },
 
-  { src = gh "lervag/vimtex" },
-
   { src = gh "lewis6991/gitsigns.nvim" },
 
   { src = gh "lukas-reineke/indent-blankline.nvim" },
@@ -207,6 +205,8 @@ vim.pack.add {
   { src = gh "RRethy/nvim-treesitter-endwise" },
   { src = gh "windwp/nvim-ts-autotag" },
   { name = names.treesitter, src = gh "nvim-treesitter/nvim-treesitter" },
+
+  { src = gh "NvimTeX/vimtex" },
 
   { src = gh "olrtg/nvim-emmet" },
 

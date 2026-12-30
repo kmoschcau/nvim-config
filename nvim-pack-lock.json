@@ -90,7 +90,7 @@
       "src": "https://github.com/mason-org/mason.nvim"
     },
     "mini.nvim": {
-      "rev": "f04658187acbcb5f43adda6660ae0cb34b3a02fa",
+      "rev": "d5b9f1220858198d38b4d34c985aef086ac3e3c8",
       "src": "https://codeberg.org/nvim-mini/mini.nvim"
     },
     "muren.nvim": {
@@ -98,7 +98,7 @@
       "src": "https://github.com/AckslD/muren.nvim"
     },
     "neoconf.nvim": {
-      "rev": "06f66d9fc32221109d7b33fa72877839321fd594",
+      "rev": "3eb50db027fd81846e6bb966c4300d9b53ecb643",
       "src": "https://github.com/folke/neoconf.nvim"
     },
     "nvim-autopairs": {
@@ -170,7 +170,7 @@
       "src": "https://github.com/chrisgrieser/nvim-rulebook"
     },
     "nvim-treesitter": {
-      "rev": "33948e31a38c921755a24f0b9edfdce29d257482",
+      "rev": "2f870a463b134ef3150a52ebbc1021c9a1cde8f2",
       "src": "https://github.com/nvim-treesitter/nvim-treesitter"
     },
     "nvim-treesitter-context": {
@@ -247,7 +247,7 @@
       "src": "https://github.com/folke/todo-comments.nvim"
     },
     "treesj": {
-      "rev": "9f349ba62c524f065d6f43254d731ddf8319b9bf",
+      "rev": "7ab2432ad90ea6eaa2aef21d9a445b1c8f193bdf",
       "src": "https://github.com/Wansmer/treesj"
     },
     "typescript-tools.nvim": {
@@ -279,8 +279,8 @@
       "src": "https://github.com/chaoren/vim-wordmotion"
     },
     "vimtex": {
-      "rev": "05846c0129bef5a6f6a1e3d5e6cee78384f8d2c9",
-      "src": "https://github.com/lervag/vimtex"
+      "rev": "f82ac76e7e5c84db98f0530b2d95bfe47e71d37b",
+      "src": "https://github.com/NvimTeX/vimtex"
     },
     "wezterm-types": {
       "rev": "230ad1fa651e0459c9a16fc59c328855604cc4e0",
