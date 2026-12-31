@@ -170,7 +170,7 @@
       "src": "https://github.com/chrisgrieser/nvim-rulebook"
     },
     "nvim-treesitter": {
-      "rev": "cd617932b93b88306d0e54dfd74b1b79e94ab17a",
+      "rev": "b6bdff135aba900ead4a138fd344dc24364e5f4a",
       "src": "https://github.com/nvim-treesitter/nvim-treesitter"
     },
     "nvim-treesitter-context": {
