@@ -62,7 +62,7 @@
       "src": "https://github.com/lewis6991/gitsigns.nvim"
     },
     "grug-far.nvim": {
-      "rev": "2ae674a4e8decb5f5eee099d573fa551e8761f6b",
+      "rev": "7efd55045b98fb471d625e8aa1f74484ea6551e3",
       "src": "https://github.com/MagicDuck/grug-far.nvim"
     },
     "indent-blankline.nvim": {
@@ -90,7 +90,7 @@
       "src": "https://github.com/mason-org/mason.nvim"
     },
     "mini.nvim": {
-      "rev": "d5b9f1220858198d38b4d34c985aef086ac3e3c8",
+      "rev": "c2aa48557b5ee2feed264bfdaef22e6aa3f38055",
       "src": "https://codeberg.org/nvim-mini/mini.nvim"
     },
     "muren.nvim": {
@@ -98,7 +98,7 @@
       "src": "https://github.com/AckslD/muren.nvim"
     },
     "neoconf.nvim": {
-      "rev": "3eb50db027fd81846e6bb966c4300d9b53ecb643",
+      "rev": "390f9e95cfb95280e04fdcefdb15e8c1752e200d",
       "src": "https://github.com/folke/neoconf.nvim"
     },
     "nvim-autopairs": {
@@ -154,7 +154,7 @@
       "src": "https://codeberg.org/mfussenegger/nvim-lint"
     },
     "nvim-lspconfig": {
-      "rev": "37967137030908f63fe654affe22d71cd2abf7d1",
+      "rev": "82a7c21e36349252857e12188f991c0316d1fa9e",
       "src": "https://github.com/neovim/nvim-lspconfig"
     },
     "nvim-navic": {
@@ -170,7 +170,7 @@
       "src": "https://github.com/chrisgrieser/nvim-rulebook"
     },
     "nvim-treesitter": {
-      "rev": "b6bdff135aba900ead4a138fd344dc24364e5f4a",
+      "rev": "5f350119167fba19886f44a6361cf3b5379b8682",
       "src": "https://github.com/nvim-treesitter/nvim-treesitter"
     },
     "nvim-treesitter-context": {
@@ -223,7 +223,7 @@
       "src": "https://github.com/nvim-lua/plenary.nvim"
     },
     "render-markdown.nvim": {
-      "rev": "980585a14875971b375d7736e1ac35152834fce0",
+      "rev": "be730c90324bd2bd39af1e1b9cb5453cbde223fd",
       "src": "https://github.com/MeanderingProgrammer/render-markdown.nvim"
     },
     "roslyn.nvim": {
